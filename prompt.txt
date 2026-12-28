@@ -1,0 +1,8 @@
+Bounty: Your Alarm Clock Went on Strike - One-Sentence Excuse
+Slug: u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263
+Deadline: 2026-12-29T08:05:00Z
+Kit: ~/workspace/makefun/alarmstrike-kit-e3-d28a
+Entry directory: ~/workspace/makefun/alarmstrike-resign-e3-d28a
+Repo: shincanx/alarmstrike-resign-e3-d28a
+Title: Consider This My Resignation
+Entry text: Consider this my resignation: you outsourced my job to three phone alarms, a smartwatch, and your mother calling twice, then kept me around purely to take the blame.
